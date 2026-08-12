@@ -1,0 +1,39 @@
+name: Build Vortex Network Launcher
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch: {}
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Kodu indir
+        uses: actions/checkout@v4
+
+      - name: Node.js kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Bagimliliklari yukle
+        run: npm install
+
+      - name: Windows exe derle
+        run: npm run dist
+
+      - name: Derlenen exe'yi artifact olarak yukle
+        uses: actions/upload-artifact@v4
+        with:
+          name: vortex-network-launcher-windows
+          path: dist/*.exe
+
+      - name: Etiketli surumde GitHub Release olustur
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.exe
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
