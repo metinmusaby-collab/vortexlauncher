@@ -1,0 +1,16 @@
+[
+  {
+    "id": "vortex-main",
+    "name": "Vortex Network",
+    "ip": "gold-way.gl.joinmc.link",
+    "pinned": true,
+    "description": "Survival / Skyblock / SMP - resmi ag sunucusu"
+  },
+  {
+    "id": "example-1",
+    "name": "Ornek Sunucu",
+    "ip": "ornek.joinmc.link",
+    "pinned": false,
+    "description": "Yer tutucu - gercek sunucuyla degistir"
+  }
+]

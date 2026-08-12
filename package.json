@@ -1,0 +1,35 @@
+{
+  "name": "vortex-network-launcher",
+  "version": "1.0.0",
+  "description": "Vortex Network icin ozel Minecraft launcher'i",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "author": "Vortex Network",
+  "license": "MIT",
+  "dependencies": {
+    "electron-store": "^8.2.0",
+    "minecraft-launcher-core": "^3.18.1",
+    "msmc": "^4.1.1"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "network.vortex.launcher",
+    "productName": "Vortex Network Launcher",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "servers.json",
+      "assets/**/*"
+    ],
+    "win": { "target": "nsis" },
+    "mac": { "target": "dmg" },
+    "linux": { "target": "AppImage" }
+  }
+}

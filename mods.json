@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "fabric-api",
+    "name": "Fabric API",
+    "required": true,
+    "description": "Diger tum modlarin calismasi icin gereken temel kutuphane."
+  },
+  {
+    "slug": "sodium",
+    "name": "Sodium",
+    "required": false,
+    "description": "FPS'i buyuk olcude artirir - PvP'de reaksiyon suresi icin kritik."
+  },
+  {
+    "slug": "lithium",
+    "name": "Lithium",
+    "required": false,
+    "description": "Sunucu/istemci tik performansini optimize eder, takilmalari azaltir."
+  },
+  {
+    "slug": "krypton",
+    "name": "Krypton",
+    "required": false,
+    "description": "Ag (network) gecikmesini azaltir - daha stabil baglanti."
+  },
+  {
+    "slug": "immediatelyfast",
+    "name": "ImmediatelyFast",
+    "required": false,
+    "description": "Render performansini iyilestirir, ekstra FPS kazandirir."
+  },
+  {
+    "slug": "entityculling",
+    "name": "Entity Culling",
+    "required": false,
+    "description": "Gorunmeyen varliklari render etmeyerek FPS artirir."
+  }
+]
